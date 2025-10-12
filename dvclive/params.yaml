@@ -1,0 +1,7 @@
+data_ingestion:
+  test_size: 0.28
+feature_engg:
+  max_features: 68
+model_train:
+  n_estimators: 49
+  random_state: 2
