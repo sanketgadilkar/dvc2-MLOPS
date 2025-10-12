@@ -1,4 +1,10 @@
 # Byte-compiled / optimized / DLL files
+data
+models
+experiments
+reports
+
+
 __pycache__/
 *.py[codz]
 *$py.class
